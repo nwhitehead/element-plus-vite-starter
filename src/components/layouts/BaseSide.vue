@@ -73,7 +73,7 @@ function handleClose(key: string, keyPath: string[]) {
         Navigator Three
       </template>
     </el-menu-item>
-    <el-menu-item index="/nav/4">
+    <el-menu-item index="/nav/4" disabled>
       <el-icon>
         <Setting />
       </el-icon>
